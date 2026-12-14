@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "id": "grand-theft-astra-6-3",
+  "title": "Grand Theft Astra 6.3",
+  "tagline": "Take the Alta Coupe down Russian Hill alongside a cable car.",
+  "description": "Start on foot on Hyde Street in San Francisco, with the Golden Gate Bridge in view. Get into the gold Alta Coupe and drive downhill past a cable car and cross traffic.",
+  "features": [
+    "The view shifts from behind the character to behind the car as you take the driver's seat.",
+    "A neighborhood minimap tracks your position along the street.",
+    "The driving display shows the car's name, plate and speed in miles per hour."
+  ],
+  "source": null,
+  "deployment": {
+    "url": "https://kshr-ai.github.io/GTAstra63/",
+    "provider": "GitHub Pages"
+  },
+  "lineage": {
+    "kind": "unverified",
+    "note": "The deployment does not establish the starting repository state or whether the builders had access to earlier runs."
+  },
+  "provenance": {
+    "builtOn": null,
+    "model": "unknown",
+    "modelSnapshot": null,
+    "reasoning": null,
+    "harness": "unknown",
+    "tools": ["Not recorded"],
+    "agentCount": null,
+    "subagentCount": null,
+    "humanInterventions": null,
+    "prompt": {
+      "status": "not-recorded",
+      "text": null,
+      "note": "No build prompt was provided or visible in the deployment."
+    }
+  },
+  "licenses": {
+    "code": "NOASSERTION",
+    "assetStatement": "The deployed HTML contains an MIT notice for three.js. The game canvas reports three.js r187. The HTML names four audio tracks without creator or license details. Rights to the game code, other assets and cover are unconfirmed.",
+    "assets": [
+      {
+        "name": "Grand Theft Astra 6.3 cover",
+        "creator": "OpenAI Codex",
+        "license": "NOASSERTION",
+        "sourceUrl": "https://kshr-ai.github.io/GTAstra63/",
+        "attribution": "Unaltered browser capture of the public deployment on 2026-12-14."
+      },
+      {
+        "name": "three.js r187",
+        "creator": "three.js authors",
+        "license": "MIT",
+        "sourceUrl": "https://github.com/mrdoob/three.js/tree/r187",
+        "attribution": "The deployed HTML states “The MIT License” and “Copyright © 2010-2026 three.js authors”."
+      },
+      {
+        "name": "Last Ferry",
+        "creator": "unknown",
+        "license": "NOASSERTION",
+        "sourceUrl": "https://kshr-ai.github.io/GTAstra63/assets/last-ferry-J7cknlnY.mp3",
+        "attribution": "The deployed HTML lists this track by title only."
+      },
+      {
+        "name": "Headlands",
+        "creator": "unknown",
+        "license": "NOASSERTION",
+        "sourceUrl": "https://kshr-ai.github.io/GTAstra63/assets/headlands-CcJ-42L_.mp3",
+        "attribution": "The deployed HTML lists this track by title only."
+      },
+      {
+        "name": "Glass Arcade",
+        "creator": "unknown",
+        "license": "NOASSERTION",
+        "sourceUrl": "https://kshr-ai.github.io/GTAstra63/assets/glass-D9PAZr5J.mp3",
+        "attribution": "The deployed HTML lists this track by title only."
+      },
+      {
+        "name": "After Hours",
+        "creator": "unknown",
+        "license": "NOASSERTION",
+        "sourceUrl": "https://kshr-ai.github.io/GTAstra63/assets/after-hours-D6FZuUA4.mp3",
+        "attribution": "The deployed HTML lists this track by title only."
+      }
+    ]
+  },
+  "presentation": {
+    "coverPath": "/showcase-covers/grand-theft-astra-6-3.png",
+    "coverAlt": "A character in a red hoodie opens the gold coupe's door on Russian Hill as a cable car climbs toward them, with the Golden Gate Bridge beyond.",
+    "controls": [
+      "Hold W to move forward on foot.",
+      "Press E beside the Alta Coupe to enter it.",
+      "Once the driving controls appear, hold W to accelerate."
+    ],
+    "limitations": [
+      "The playtest was shallow. Chromium with SwiftShader at 1280×720 and MAX graphics ran at about 0.8 fps (four animation frames in 5.1 seconds).",
+      "Chromium blocked autofocus on two buttons and a div in the cross-origin frame. Clicking Mirage’s play button gave the game keyboard focus.",
+      "Mirage’s “Loading verified deployment…” message stayed over the game during the local driving test.",
+      "The frame console reported WebGL stalls during pixel reads on SwiftShader.",
+      "The first W hold during vehicle entry left the speed at zero. Holding W again once the driving controls appeared worked.",
+      "Only forward movement, entry and acceleration in one car were tested. Objectives, restart and other vehicles were untested.",
+      "Untested on foot were A/S/D, Q, Shift, Space, T for the cable car and O to equip.",
+      "Untested in the car were A/S/D, Space to brake, Shift for the handbrake, E to exit and L for the radio.",
+      "Camera (C), graphics (G), guide (I), map (M), pause and settings were untested.",
+      "Mouse look, pointer lock, touch and gamepad input were untested.",
+      "The source repository, deployed commit, build date and starting state are unknown.",
+      "The model, snapshot, reasoning level, harness, tools, agent and subagent counts, human interventions and build prompt are unknown.",
+      "The game code and asset licenses beyond the three.js notice are unconfirmed.",
+      "Permission to publish the cover under CC0 is unconfirmed.",
+      "Host control and a commitment to freeze the game are unconfirmed. The live game may change."
+    ],
+    "protocolVersion": 1
+  }
+}
