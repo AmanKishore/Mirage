@@ -9,7 +9,10 @@
     "A neighborhood minimap tracks your position along the street.",
     "The driving display shows the car's name, plate and speed in miles per hour."
   ],
-  "source": null,
+  "source": {
+    "repositoryUrl": "https://github.com/KSHR-AI/GTAstra63",
+    "commit": "192197cee37a07f8e309159bdff2cdcbd72b29ab"
+  },
   "deployment": {
     "url": "https://kshr-ai.github.io/GTAstra63/",
     "provider": "GitHub Pages"
@@ -19,29 +22,29 @@
     "note": "The deployment does not establish the starting repository state or whether the builders had access to earlier runs."
   },
   "provenance": {
-    "builtOn": null,
-    "model": "unknown",
+    "builtOn": "2026-12-12",
+    "model": "GPT 6.3 Astra persistent",
     "modelSnapshot": null,
     "reasoning": null,
-    "harness": "unknown",
+    "harness": "Niteshift",
     "tools": ["Not recorded"],
     "agentCount": null,
     "subagentCount": null,
     "humanInterventions": null,
     "prompt": {
-      "status": "not-recorded",
-      "text": null,
-      "note": "No build prompt was provided or visible in the deployment."
+      "status": "published",
+      "text": "I would like to build a end to end GTA clone. I want you to act as the project lead use as many agents as needed to get this project done. The goal is to be able to play this in the browser and it should be AAA quality. Let me know if you would like access to tools like Unreal Engine or if you need GPUs from Modal. But I want you to make an incredible game. \n\nStart by giving me a plan for what you want and any tools that you need from me to build this impressive game",
+      "note": "Complete initial request from December 11, 2026. Later follow-ups are excluded. The owner reports December 12, 2026 as the build date."
     }
   },
   "licenses": {
-    "code": "NOASSERTION",
-    "assetStatement": "The deployed HTML contains an MIT notice for three.js. The game canvas reports three.js r187. The HTML names four audio tracks without creator or license details. Rights to the game code, other assets and cover are unconfirmed.",
+    "code": "MIT",
+    "assetStatement": "The owner specifies MIT for the game code and authorized CC0-1.0 for the unedited cover. The deployed HTML contains an MIT notice for three.js, and the canvas reports r187. The HTML names four audio tracks without creator or license details. Other asset rights remain unverified.",
     "assets": [
       {
         "name": "Grand Theft Astra 6.3 cover",
         "creator": "OpenAI Codex",
-        "license": "NOASSERTION",
+        "license": "CC0-1.0",
         "sourceUrl": "https://kshr-ai.github.io/GTAstra63/",
         "attribution": "Unaltered browser capture of the public deployment on 2026-12-14."
       },
@@ -101,11 +104,11 @@
       "Untested in the car were A/S/D, Space to brake, Shift for the handbrake, E to exit and L for the radio.",
       "Camera (C), graphics (G), guide (I), map (M), pause and settings were untested.",
       "Mouse look, pointer lock, touch and gamepad input were untested.",
-      "The source repository, deployed commit, build date and starting state are unknown.",
-      "The model, snapshot, reasoning level, harness, tools, agent and subagent counts, human interventions and build prompt are unknown.",
-      "The game code and asset licenses beyond the three.js notice are unconfirmed.",
-      "Permission to publish the cover under CC0 is unconfirmed.",
-      "Host control and a commitment to freeze the game are unconfirmed. The live game may change."
+      "The starting state and isolation from earlier work are unverified.",
+      "The model snapshot, reasoning level, tools, agent and subagent counts and number of human interventions were not recorded here.",
+      "The published prompt covers the initial request only. Later instructions are excluded.",
+      "The creators and licenses of the four named audio tracks and rights to other game assets remain unconfirmed.",
+      "The owner says the game at this URL will stay unchanged. Future availability and content cannot be independently guaranteed."
     ],
     "protocolVersion": 1
   }
